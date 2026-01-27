@@ -1,6 +1,6 @@
 
 MYLIBC_DIR = ../myclib
-CFLAGS = -Wall -Werror -Wextra -pedantic -I$(MYLIBC_DIR)/include
+CFLAGS = -Wall -Werror -Wextra -pedantic -I$(MYLIBC_DIR)/include -Wshadow
 LDFLAGS = -L$(MYLIBC_DIR) -lmylibc -lm
 
 all: main.c mylibc
